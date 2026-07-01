@@ -2,7 +2,7 @@
 
 A command-line wrapper for managing dynamic DNS [^2] records via `nsupdate`.
 
-<details>
+<details open>
 <summary>sophie.gif</summary>
 
 ![](./sophie.gif) 
