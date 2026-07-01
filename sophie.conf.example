@@ -1,0 +1,20 @@
+# defaults
+DEFAULT_TTL=321
+
+# custom dialogrc
+# [[   -f ~/.dialogrc ]] - comment out DIALOGRC
+# [[ ! -f ~/.dialogrc ]] - dialog uses terminal theme / compiled-in defaults 
+DIALOGRC="~/path/to/custom.dialogrc"
+
+# duloc.lan
+ZONE_NAME="example.com"
+ZONE_SERVER["${ZONE_NAME}"]="IP.AD.DR.ESS"
+ZONE_KEY["${ZONE_NAME}"]="/path/to/example.com.key"
+
+# baby's first domain
+ZONE_NAME="babysfirstdomain.org"
+ZONE_SERVER["${ZONE_NAME}"]="IP.AD.DR.RESS"
+ZONE_KEY["${ZONE_NAME}"]="/path/to/another/tsig.key"
+
+unset ZONE_NAME
+
