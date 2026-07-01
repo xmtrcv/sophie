@@ -4,9 +4,7 @@ A command-line wrapper for managing dynamic DNS [^2] records via `nsupdate`.
 
 <details open>
 <summary>sophie.gif</summary>
-
-![](./sophie.gif) 
-
+<img src="./sophie.gif" width="720">
 </details>
 
 ## Requirements
