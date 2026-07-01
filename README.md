@@ -4,7 +4,7 @@ A command-line wrapper for managing dynamic DNS [^2] records via `nsupdate`.
 
 <details>
 <summary>sophie.gif</summary>
-![](sophie.gif) 
+![](./sophie.gif) 
 </details>
 
 ## Requirements
@@ -31,7 +31,6 @@ ZONE_KEY["${ZONE_NAME}"]="/path/to/example.com.key"
 ./sophie.sh
 ```
 
-## Reference
 
 [^1]: [Sophie Germain](https://en.wikipedia.org/wiki/Sophie_Germain)
 [^2]: [53_(number)](https://en.wikipedia.org/wiki/53_(number)) 
